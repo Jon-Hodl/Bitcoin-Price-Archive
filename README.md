@@ -99,7 +99,7 @@ No rate limits! This is a static JSON file served via GitHub Pages CDN. Cache as
 
 ## License
 
-MIT - Free for any use
+[MIT License](./LICENSE) — see the LICENSE file for full terms.
 
 ## Contributing
 

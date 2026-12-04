@@ -4,6 +4,8 @@
 
 A free, public API for historical Bitcoin price data. Updated daily from mempool.space.
 
+Learn more at [what is bitcoin](https://www.whatisbitcoin.com).
+
 ## Quick Start
 
 ### Get All Prices
